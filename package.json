@@ -1,0 +1,39 @@
+{
+  "name": "pidstack-isa-lint",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI and AI-agent skill that validates P&ID instrument tags against ANSI/ISA-5.1 across JSON, CSV, and SVG files.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://github.com/yuriiss/pidstack-isa-lint",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yuriiss/pidstack-isa-lint.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yuriiss/pidstack-isa-lint/issues"
+  },
+  "keywords": [
+    "pid",
+    "isa-5.1",
+    "instrumentation",
+    "linter",
+    "engineering",
+    "process-engineering",
+    "svg",
+    "pidstack"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "pidstack-isa-lint": "./bin/cli.mjs"
+  },
+  "exports": {
+    ".": "./src/linter.mjs",
+    "./isa51": "./src/isa51.mjs",
+    "./parsers": "./src/parsers.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}
