@@ -63,6 +63,12 @@ Drop `SKILL.md` into your agent's skills folder so it validates every generated 
 
 Build interactive, animated P&ID diagrams and verify loops visually at **[pidstack.com](https://pidstack.com)** (or connect via MCP at `https://pidstack.com/mcp`).
 
+## Related reference pages
+
+- [P&ID symbol set](https://pidstack.com/sets/pid): valves, pumps, vessels and ISA-5.1 instrument bubbles to draw the tags you lint.
+- [P&ID line symbols (ISA-5.1)](https://pidstack.com/blog/pid-line-symbols-isa-5-1): how signal and process lines are drawn on a sheet.
+- [P&ID symbols explained](https://pidstack.com/blog/pid-symbols-explained): an overview for reading a drawing.
+
 ## Development & Tests
 
 ```bash
